@@ -1,7 +1,7 @@
 * Go to the file, invalidate caches, check all the checkboxes, and invalidate caches
 * Make sure IntelliJ can access the Tomcat folder by typing the following command in the terminal : 
 
-    sudo chmod -R 777 /opt/tomcat
+        sudo chmod -R 777 /opt/tomcat
 
 * Now add configuration for tomcat in Intellij : 
 
